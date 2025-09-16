@@ -1,0 +1,15 @@
+[package]
+name = "Job-board-with-skill-verificiation-Matches-resume-to-on-chain-data"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0xa745c382ca0a102fa3c19ced433dbe855a87b3f5a1b49155da9da665401041cd"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
